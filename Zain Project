@@ -1,0 +1,48 @@
+flowchart TD
+
+A[Phase 1: Request Reception\n(Gendi)] --> A1[Receive request & open Business Form]
+A1 --> A2[Verify client details]
+A2 --> A3[Check SIM serial vs Zain data]
+A3 --> A4[Test SIM & confirm IP]
+
+A4 --> B[Phase 2: Equipment Preparation\n(Gendi)]
+B --> B1[Collect router from warehouse]
+B1 --> B2[Insert SIM & test device]
+B2 --> B3[Ensure router & SIM working]
+
+B3 --> C[Phase 3: Ticket & Configuration\n(Gendi + Rehan Team)]
+C --> C1[Email config team with SIM & router details]
+C1 --> C2[Attach Business Form]
+C2 --> C3[Rehan team config router]
+C3 --> C4[DIA BO approval - Ready for install]
+
+C4 --> D[Phase 4: Verification\n(Gendi)]
+D --> D1[Access router]
+D1 --> D2[Confirm config + login]
+D2 --> D3[Test end-to-end service]
+
+D3 --> E[Phase 5: Client Coordination\n(Gendi)]
+E --> E1[Inform client]
+E1 --> E2[Agree installation date/time]
+E2 --> E3[Arrange permits if needed]
+E3 --> E4[Confirm with field team]
+
+E4 --> F[Phase 6: On-Site Installation\n(Gendi)]
+F --> F1[Dispatch team to site]
+F1 --> F2[Install router & connect]
+F2 --> F3[Upload photos & notes to OWS]
+
+F3 --> G[Phase 7: FLM Verification\n(Rehan Team)]
+G --> G1[Receive photos & details]
+G1 --> G2[Check compliance & quality]
+G2 --> G3[FLM approval follow-up]
+
+G3 --> H[Phase 8: DIA BO Follow-up\n(Rehan Team)]
+H --> H1[Validate configuration]
+H1 --> H2[Ensure reachability]
+H2 --> H3[Add site to monitoring tools]
+
+H3 --> I[Phase 9: Final Hand Over\nRehan + Gendi]
+I --> I1[Officially hand over to client]
+I1 --> I2[Update tracking system]
+I2 --> I3[Close ticket – Final HO]
